@@ -1,0 +1,12 @@
+[Schweiz] Migros verkauft Mehrheitsbeteiligung Luzerner Grossbaeckerei Hug 19 Dez Portfolio-Bereinigung Industriesparte Fokus Kerngeschaeft
+[Schweiz] Zollstreit USA moegliche Amtsgeheimnisverletzung Seco-Staatssekretaerin Helene Budliger Artieda Bundeskanzlei in Kontakt mit Bundesanwaltschaft 19 Dez
+[Schweiz] Boerse Wochenende geschlossen Ausblick letzte duenn gehandelte Boersenwoche vor Jahreswechsel ab Mo 21 Dez
+[Schweiz Reserve nicht im Bericht] Nestle 200 Mio CHF Malaysia 2027-2030, Infracore haelt an 70-Mio-Angebot Spital Wetzikon fest 19 Dez, Haute Capital Aktionaere lehnen Boersenrueckzug ab 19 Dez
+[Apple] ruhiges Vor-Feiertags-Wochenende kein neues Release iOS 27.4 oeffentliche Beta laeuft seit Mitte Woche (Safari Bildersuche feinere Siri-Stimme, nicht neu) Arbeits-Tools Power BI/Office ruhig nach Copilot-Welle Vorwoche
+[Raumfahrt] Starship Flug 16 Starttag heute So 20 Dez ~22 Uhr MEZ (21:00 UTC Fenster 75 Min) Starbase TX erstmals doppelte Bergung beider Stufen Booster T+6,5 Min Ship T+22,5 h 24 Starlink V3 drei mit Kameras pruefen Hitzeschild im Orbit Hitzeschild-Nachbesserung mehr Kachel-Halterungen Booster MECO 1 Sek frueher mehr Treibstoffreserve (Fix Flug-15-Boosterverlust) Ausweich 21/22 Dez (Starttag-Framing, vorher nur Go/NET)
+[Raumfahrt] Ariane 6 MetOp-SGB1 Kourou weiter wetterbedingt am Boden wartet auf Start (Fortsetzung, Scrub 17/18 Dez)
+[Raumfahrt] kein neuer TWIS-Pick neustes This Week in Spaceflight weiterhin Starship's Next Era Has Arrived (~14/15 Dez) bereits ausgeschoepft kein neueres Episoden-Video
+[AI] Anthropic und OpenAI uebers Wochenende ruhig seit Mitte Woche nichts Neues (explizit vermerkt)
+[AI] Google Gemini Helium global ausgerollt 18/19 Dez neues schnelles effizientes Modell ersetzt einen Monat altes Gemini Hydrogen gleicher Spitzenwert Denkleistung ~40 Prozent weniger Ausgabe-Token tiefere Kosten schnellere Antworten Coding/mehrstufige Aufgaben
+[AI Reserve nicht im Bericht] OpenAI Researchers Gaps Tracking Codex Decisions 19 Dez, Gemini Android tiefere Google-Messages-Integration RCS/SMS 19 Dez, Anthropic Quick Write Dictation/Live Translation 17 Dez (>36h)
+[Termin] heute So 20 Dez Starship Flug 16 ~22 Uhr MEZ (Ausweich 21/22 Dez) Mo 21 Dez Anthropic Nasdaq-100-Aufnahme 28 Dez Artemis III Betankungstest NET Pad 39B 8 Jan Claude Science Enterprise-Ende 19 Jan Starliner-1 unbemannt 31 Jan Starship Flug 17 NET erster Florida-Start LC-39A 22 Jan/20 Feb Power-BI-Copilot/New Glenn RTF Maerz 2027 moegliche SNB-Zinserhoehung
